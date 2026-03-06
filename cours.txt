@@ -1,0 +1,149 @@
+Flex (FlexBox)
+Propriété flex Container (parent)
+e{
+    display:flex;
+    flex-direction:row|column
+    justify-content: aligneemnt par rapport a l'axe principale
+    align-items: axe secondaire
+}
+Propriété items 
+
+
+Les middleware
+
+HTTP request (router) ->middleware -> controller -> model|view
+=> verification
+
+Router ->middleware (ex: auth) -> <-
+
+
+Les Factories et les seeders
+=> generer des données de test
+Factories = Definir comment fabriquer un model
+Seeders = Decide quoi inserer et combien
+
+Les relations 
+MCD => Model Conceptuel des données
+Entité
+Cardinalité 0,1,n
+Relation
+
+A(1,1) -> (n,1)BJ
+
+One to One
+One to Many
+Many to Many (1,n) 1,n
+
+
+Action 
+restrict => Article Comment
+cascade => Article Comment
+Set null => Article php
+3
+
+Articles(1,n)  -> (1,1)Commentaire(1,1) -> (n,1)users
+Query Scope => c'est une fonction dans le model qui permet de reutiliser une filtre sql
+
+index :
+Post::where("status","active")->take(3) -> get();
+posts
+Post::where()->()get()
+
+Post::active()->take(3)->get();
+Post::active()->get()
+
+
+
+Query Scope 
+
+Policies & Authorization
+=> Policy => Definir Authorization => (suppression, modification)
+
+
+laravel 10 - 
+protected $policies = [
+    Post::class => PostPolicy::class
+]
+
+Syllabus laravel A - Z
+
+Debutant
+
+Routing
+controller
+view
+migration
+CRUD ORM ELOQUENT
+
+Intermediaire
+
+middleware
+Resource controller
+Relationship avec ORM
+
+ENUM
+QUERY Scope
+Policy
+
+Avancés
+Event et Listener
+Jobs et Queue
+Broadcasting (notification , etc)
+
+API => Application Programming Interface => Interface de progammation des Application
+
+
+API => pont de communiquation entre deux Application ( web mobile desktop)
+    => SOAP => utilise XML, tres strictes,  
+    => REST => Represetationnal State Transfert => HTTP(GET,POST,DELETE, PUT|PATCH,HEAD,etc), JSON => JavaScript Object Notation
+    => GraphQL => Graph QUERY Language => JSON 
+    => WebSocket => real Time, (ping pong) => base sur les channel (redis)
+
+Postman, insomia, thunder client
+
+
+
+API REST =>JSON =>    JSON <= client
+
+Laravel resource 
+JsonResource :pour retourner une seul donnée JSON
+ResourceCollection : Pour retourner plusieurs données en JSON
+
+
+Authentification API
+laravel/sanctum
+composer require laravel/sanctum
+
+Pour les api (session pour l'auth)
+=> token
+
+Event et Listener
+
+event = evenement
+Listener => ecoute des evenement
+
+Jobs et queue => optimisation de la performance 
+=> Executer tâche lourde en arrière plan
+exemple:
+ envoi d'une mail
+ Generation des fichier (pdf, csv,xlsx)
+ notification des plusieurs utilisateur
+
+Concepte 
+    Job =>Class qui contient la tâche a executé
+    queue => File d'attente où les jobs sont stockés
+    worker => Processus qui éxecute les jobs
+
+
+
+php artisan queue:table
+
+php artisan make:job non de la class
+
+php artisan queue:work
+
+blade + JavaScript Ajax
+
+livewire => composant interactif
+vue Laravel + JavaScript Ajax ()
+

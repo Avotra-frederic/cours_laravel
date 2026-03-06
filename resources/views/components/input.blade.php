@@ -1,0 +1,1 @@
+<input type="{{ $type }}" name="{{ $name }}" value="{{ $value }}" placeholder="{{ $placeholder }}" class="w-full py-5 px-3 border border-slate-400 rounded mb-3">
