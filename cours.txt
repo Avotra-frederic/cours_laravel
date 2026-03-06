@@ -147,3 +147,4 @@ blade + JavaScript Ajax
 livewire => composant interactif
 vue Laravel + JavaScript Ajax ()
 
+utilisation des branches
